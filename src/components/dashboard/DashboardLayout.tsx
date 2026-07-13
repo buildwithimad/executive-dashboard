@@ -38,7 +38,7 @@ export default function DashboardLayout({ data }: DashboardLayoutProps) {
 
         {/* RIGHT SIDE */}
         <div className="xl:pl-1 w-full overflow-hidden">
-          <SectionHeader title="Trends & Structural Risk (2022 → Today)" type="chart" />
+          <SectionHeader title="Trends & Structural Risk (2025 → Today)" type="chart" />
           <RevenueTrend data={data.trends} />
           <ProductMix data={data.productMix} />
           <div className="mt-3 flex flex-col xl:grid xl:grid-cols-12 gap-3 xl:h-[312px] mb-4 w-full h-auto">
